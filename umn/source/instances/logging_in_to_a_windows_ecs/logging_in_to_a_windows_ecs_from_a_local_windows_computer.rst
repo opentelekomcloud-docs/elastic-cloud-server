@@ -2,8 +2,8 @@
 
 .. _en-us_topic_0017955381:
 
-Logging In to a Windows ECS from a Windows Server
-=================================================
+Logging In to a Windows ECS from a Local Windows Computer
+=========================================================
 
 Scenarios
 ---------
@@ -28,7 +28,7 @@ If your local server runs Windows, you can use the remote desktop connection too
 
 #. Click the start menu on the local server.
 
-#. In the **Search programs and files** text box, enter **mstsc**.
+#. In the **Search programs and files** text box, enter **mstsc** to open the **Remote Desktop Connection** dialog box.
 
 #. In the **Remote Desktop Connection** dialog box, click **Show Options**.
 

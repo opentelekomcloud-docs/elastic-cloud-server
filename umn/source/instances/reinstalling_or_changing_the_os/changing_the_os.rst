@@ -8,7 +8,7 @@ Changing the OS
 Scenarios
 ---------
 
-If the OS running on an ECS cannot meet service requirements, change the ECS OS.
+If the OS running on an ECS cannot meet your service requirements, for example, a higher OS version is required, you can change the ECS OS.
 
 The cloud platform supports changing between image types (public images, private images, and shared images) and between OSs. You can change your OS by changing your ECS image.
 
@@ -16,7 +16,7 @@ Constraints
 -----------
 
 -  An OS change takes about 1 to 4 minutes to complete. During this process, the ECS status is **Changing OS**.
--  Do not perform any operations on the ECS before the system injects the password or key, or the login will fail.
+-  For a few minutes after the OS change completes, the system injects the password or key information. Do not perform other operations on the ECS during this period to prevent injection failure and login issues.
 -  The ECS for which you want to change the OS must be in any of the following states: **Stopped**, **Reinstallation failed**, or **Failed to change the OS**.
 -  The target ECS must have a system disk attached.
 -  The EVS disk quota must be greater than 0.

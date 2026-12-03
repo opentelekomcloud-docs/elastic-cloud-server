@@ -106,7 +106,7 @@ For details, see "Registering an Image File as a Private Image" in *Image Manage
 Setting NIC Multi-Queue for the Image
 -------------------------------------
 
-Windows OSs have not commercially supported NIC multi-queue. If you enable NIC multi-queue in a Windows image, starting an ECS created using such an image may be slow.
+Windows does not yet support NIC multi-queue for commercial use. If you enable NIC multi-queue in a Windows image, starting an ECS created using such an image may be slow.
 
 Use one of the following methods to set the NIC multi-queue attribute:
 

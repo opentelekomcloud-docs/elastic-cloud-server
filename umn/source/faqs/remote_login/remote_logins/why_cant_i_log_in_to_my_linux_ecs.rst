@@ -221,7 +221,7 @@ After you configure the whitelist, SSH logins will be allowed only from IP addre
       -  Before enabling the whitelist to control SSH logins, ensure that all IP addresses that need to initiate SSH logins are added to the whitelist. Otherwise, you cannot remotely log in to your ECS through SSH.
       -  Exercise caution when adding a local IP address to the whitelist. This will make HSS no longer restrict access from this IP address to your ECSs.
 
-   For details about SSH login IP whitelist, see `Configuring Server Login Protection <https://docs.otc.t-systems.com/host-security-service/umn/enabling_hss/common_security_configuration/configuring_server_login_protection.html#hss-01-0566>`__.
+   For details about the SSH login IP whitelist, see `Configuring Server Login Protection <https://docs.otc.t-systems.com/host-security-service/umn/enabling_hss/common_security_configuration/configuring_server_login_protection.html#hss-01-0566>`__.
 
 .. _en-us_topic_0105127983__section1977334311553:
 

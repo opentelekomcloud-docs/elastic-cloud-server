@@ -21,7 +21,7 @@ ECS-related Services
 
    Automatically adjusts ECS resources based on the configured AS policies. This improves resource usage and reduces resource costs.
 
--  Elastic Load Balancing (ELB)
+-  **Elastic Load Balancing (ELB)**
 
    Automatically distributes traffic to multiple ECSs. This enhances system service and fault tolerance capabilities.
 
@@ -39,7 +39,7 @@ ECS-related Services
 
 -  Cloud Eye
 
-   Allows you to check the status of monitored service objects after you have obtained an ECS. This can be done without requiring additional plug-ins be installed. For details about the metrics supported by ECS, see :ref:`Basic ECS Metrics <en-us_topic_0030911465>`.
+   Allows you to check the status of monitored service objects after you have obtained an ECS. This can be done without requiring additional plug-ins to be installed. For details about the metrics supported by ECS, see :ref:`Basic ECS Metrics <en-us_topic_0030911465>`.
 
 -  Key Management Service (KMS)
 

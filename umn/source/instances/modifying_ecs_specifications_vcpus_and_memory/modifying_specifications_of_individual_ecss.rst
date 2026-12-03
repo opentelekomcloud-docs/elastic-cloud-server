@@ -72,6 +72,19 @@ Step 1: Modify Specifications
 
    To do so, select the target DeH from the drop-down list. If no DeH is available in the drop-down list, it means remaining DeH resources are insufficient and cannot be used to create the ECS with new specifications.
 
+#. (Optional) Select **Specify CPU options**.
+
+   To configure hyper-threading for an ECS, select **Specify CPU options**.
+
+   For details about hyper-threading, see :ref:`Enabling or Disabling Hyper-Threading <en-us_topic_0000001400845214>`.
+
+#. (Optional) Set **Threads per Core**.
+
+   This parameter is displayed when **Specify CPU options** is selected. Select a value from the **Threads per Core** drop-down list.
+
+   -  **1**: one thread per core, which means hyper-threading is disabled.
+   -  **2** (default value): two threads per core, which means hyper-threading is enabled.
+
 #. Click **Next**.
 
 #. Confirm the new specifications and click **Submit**.
@@ -80,7 +93,7 @@ Step 1: Modify Specifications
 
    a. On the console, check whether **Failures** is displayed by referring to :ref:`Viewing Failed Tasks <en-us_topic_0108255889>`.
 
-      -  If yes, go to step :ref:`10.b <en-us_topic_0013771092__li6253192246>`.
+      -  If yes, go to step :ref:`12.b <en-us_topic_0013771092__li6253192246>`.
       -  If no, the specifications have been modified.
 
    b. .. _en-us_topic_0013771092__li6253192246:
