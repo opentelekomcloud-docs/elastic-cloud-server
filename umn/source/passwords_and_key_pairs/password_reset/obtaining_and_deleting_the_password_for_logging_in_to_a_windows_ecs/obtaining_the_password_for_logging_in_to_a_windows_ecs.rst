@@ -74,6 +74,6 @@ Obtaining the Password Through APIs
 
       **openssl pkcs8 -topk8 -inform PEM -outform DER -in rsa_pem.key -out pkcs8_der.key -nocrypt**
 
-   b. Invoke the Java class library **org.bouncycastle.jce.provider.BouncyCastleProvider** and use the key file to edit the code decryption ciphertext.
+   b. Call the Java library **org.bouncycastle.jce.provider.BouncyCastleProvider** and write code to decrypt the ciphertext using a key file.
 
 .. |image1| image:: /_static/images/en-us_image_0000002188678994.png

@@ -8,7 +8,7 @@ Logging In to a Linux ECS Using an SSH Password
 Scenarios
 ---------
 
-This section describes how to use an SSH password to remotely log in to a Linux ECS from a Windows and a Linux server, respectively.
+This section describes how to use an SSH password to remotely log in to a Linux ECS from Windows and Linux servers, respectively.
 
 .. important::
 

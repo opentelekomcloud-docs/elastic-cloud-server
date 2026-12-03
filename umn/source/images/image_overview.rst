@@ -8,7 +8,7 @@ Image Overview
 What Is an Image?
 -----------------
 
-An image is an ECS or BMS template that contains an OS or service data. It may also contain proprietary software and application software, such as database software. Images are classified into public, private, and shared images.
+An image is an ECS or BMS template that contains software and required configurations. It includes an OS or service data, and may also include application software (such as database software) and proprietary software. Images are classified into public, private, and shared images.
 
 Image Management Service (IMS) allows you to easily create and manage images. You can create an ECS using a public image, private image, or shared image. You can also create a private image from an ECS or external image file.
 

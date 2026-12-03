@@ -2,13 +2,13 @@
 
 .. _en-us_topic_0275383051:
 
-Logging In to a Windows ECS from a Linux Server
-===============================================
+Logging In to a Windows ECS from a Local Linux Computer
+=======================================================
 
 Scenarios
 ---------
 
-This section describes how to log in to a Windows ECS from a Linux server.
+This section describes how to log in to a Windows ECS from a Linux computer.
 
 Prerequisites
 -------------

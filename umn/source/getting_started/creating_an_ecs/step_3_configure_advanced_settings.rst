@@ -97,4 +97,19 @@ Advanced Settings
 
       If you have created an agency in IAM, you can select the agency from the drop-down list and obtain specified operation permissions. For instructions about how to create an agency, see *Identity and Access Management User Guide*.
 
+   -  CPU Options
+
+      This configuration is optional.
+
+      -  To configure hyper-threading for an ECS, select **Specify CPU options**.
+
+         For details about hyper-threading, see :ref:`Enabling or Disabling Hyper-Threading <en-us_topic_0000001400845214>`.
+
+   -  Threads per Core
+
+      This parameter is displayed when **Specify CPU options** is selected. You can select a value from the drop-down list.
+
+      -  **1**: one thread per core, which means hyper-threading is disabled.
+      -  **2** (default value): two threads per core, which means hyper-threading is enabled.
+
 #. Click **Next: Confirm**.

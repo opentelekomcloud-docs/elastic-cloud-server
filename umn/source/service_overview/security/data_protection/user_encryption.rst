@@ -68,6 +68,6 @@ The key used for encryption relies on the Key Management Service (KMS). KMS uses
 
 .. note::
 
-   After disabling a CMK or scheduling the deletion of a CMK takes effect, the EVS disk encrypted using this CMK can still be used until the disk is detached from and then attached to an ECS again. During this process, the disk fails to be attached to the ECS because the CMK cannot be obtained, so the EVS disk becomes unavailable.
+   If the CMK used to encrypt an EVS disk is disabled or scheduled for deletion, the disk continues to function normally after the operation takes effect. However, if the disk is detached and then reattached to an ECS, the attachment fails because the key cannot be retrieved, rendering the disk unavailable.
 
 For details, see *Key Management Service User Guide*.
