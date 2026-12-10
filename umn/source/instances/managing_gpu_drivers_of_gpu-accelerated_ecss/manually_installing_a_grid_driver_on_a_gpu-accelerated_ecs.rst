@@ -52,11 +52,11 @@ Purchasing a GRID License
 
    Log in to the `official NVIDIA website <https://enterpriseproductregistration.nvidia.com/?LicType=EVAL&ProductFamily=vGPU>`__ and enter desired information.
 
-   For details about how to sign up for an account and apply for a trial license, see the `official NVIDIA help page <https://nvid.nvidia.com/NvidiaUtilities/#/needHelp>`__.
+   For precautions on registering an account and applying for a trial license, see the `official NVIDIA documentation <https://nvid.nvidia.com/NvidiaUtilities/#/needHelp>`__.
 
    .. note::
 
-      The method of using a trial license is the same as that of using an official license. You can use an official license to activate an account with a trial license to prevent repetitive registration. The trial license has a validity period of 90 days. After the trial license expires, it cannot be used anymore. Purchase an official license then.
+      A trial license is used in the same way as a commercial license. You can keep your trial account to activate a commercial license without registering again. A trial license is valid for 90 days, after which the account expires and can no longer be used. Purchase a commercial license before the trial expires.
 
 
    .. figure:: /_static/images/en-us_image_0000002114597602.png
@@ -297,7 +297,7 @@ Installing the GRID Driver and Configuring the License
 
 #. Open the NVIDIA control panel on the Windows control panel.
 
-#. Enter the IP address and port number of the deployed license server in the level-1 license server, and then click **Apply**. If the message indicating that you have obtained a GRID license is displayed, the installation is successful. Additionally, the MAC address of the GPU-accelerated ECS with the GRID driver installed is displayed on the **Licensed Clients** page of the license server management console.
+#. In **Primary License Server**, enter the IP address and port of your deployed license server, and click **Apply**. If the message indicating that you have obtained a GRID license is displayed, the installation is successful. Additionally, the MAC address of the GPU-accelerated ECS with the GRID driver installed is displayed on the **Licensed Clients** page of the license server management console.
 
 
    .. figure:: /_static/images/en-us_image_0178370293.png

@@ -21,7 +21,7 @@ Prerequisites
 Solution
 --------
 
-#. On the local Windows computer, click **Start**. In the **Search programs and files** text box, enter **mstsc**.
+#. On the local Windows computer, click **Start**. In the **Search programs and files** text box, enter **mstsc** and press **Enter**.
 
    The **Remote Desktop Connection** window is displayed.
 

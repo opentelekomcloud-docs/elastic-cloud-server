@@ -54,7 +54,7 @@ Before remotely logging in to your ECS using MSTSC, change the resolution of the
 
 #. On your local computer (client), click **Start**.
 
-#. In the **Search programs and files** text box, enter **mstsc**.
+#. In the **Search programs and files** text box, enter **mstsc** and press **Enter**.
 
 #. In the **Remote Desktop Connection** window, click **Show Options** in the lower left corner.
 

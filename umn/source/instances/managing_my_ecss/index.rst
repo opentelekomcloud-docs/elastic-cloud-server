@@ -6,6 +6,7 @@ Managing My ECSs
 ================
 
 -  :ref:`Changing the Time Zone for an ECS <en-us_topic_0040630518>`
+-  :ref:`Enabling or Disabling Hyper-Threading <en-us_topic_0000001400845214>`
 -  :ref:`Obtaining Metadata and Passing User Data <en-us_topic_0140313879>`
 -  :ref:`Changing ECS Names <en-us_topic_0142266317>`
 -  :ref:`Migrating an ECS to a DeH <en-us_topic_0133365988>`
@@ -19,6 +20,7 @@ Managing My ECSs
    :hidden: 
 
    changing_the_time_zone_for_an_ecs
+   enabling_or_disabling_hyper-threading
    obtaining_metadata_and_passing_user_data/index
    changing_ecs_names
    migrating_an_ecs_to_a_deh
