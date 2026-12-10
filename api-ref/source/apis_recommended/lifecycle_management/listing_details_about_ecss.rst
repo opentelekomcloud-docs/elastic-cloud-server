@@ -659,11 +659,21 @@ Response
    |                                      |                               |                                                                                                                                                                                                                                                       |
    |                                      |                               | N/A                                                                                                                                                                                                                                                   |
    +--------------------------------------+-------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+   | cpu_options                          | Object                        | **Definition**                                                                                                                                                                                                                                        |
+   |                                      |                               |                                                                                                                                                                                                                                                       |
+   |                                      |                               | Specifies the CPU options.                                                                                                                                                                                                                            |
+   |                                      |                               |                                                                                                                                                                                                                                                       |
+   |                                      |                               | For details, see :ref:`Table 6 <en-us_topic_0094148850__table39151318154211>`.                                                                                                                                                                        |
+   |                                      |                               |                                                                                                                                                                                                                                                       |
+   |                                      |                               | **Range**                                                                                                                                                                                                                                             |
+   |                                      |                               |                                                                                                                                                                                                                                                       |
+   |                                      |                               | N/A                                                                                                                                                                                                                                                   |
+   +--------------------------------------+-------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
    | security_options                     | Object                        | **Definition**                                                                                                                                                                                                                                        |
    |                                      |                               |                                                                                                                                                                                                                                                       |
    |                                      |                               | Specifies the secure boot option.                                                                                                                                                                                                                     |
    |                                      |                               |                                                                                                                                                                                                                                                       |
-   |                                      |                               | For details, see :ref:`Table 6 <en-us_topic_0094148850__table137954971413>`.                                                                                                                                                                          |
+   |                                      |                               | For details, see :ref:`Table 7 <en-us_topic_0094148850__table137954971413>`.                                                                                                                                                                          |
    |                                      |                               |                                                                                                                                                                                                                                                       |
    |                                      |                               | **Range**                                                                                                                                                                                                                                             |
    |                                      |                               |                                                                                                                                                                                                                                                       |
@@ -720,9 +730,37 @@ Response
    |                         |                       | N/A                                                    |
    +-------------------------+-----------------------+--------------------------------------------------------+
 
+.. _en-us_topic_0094148850__table39151318154211:
+
+.. table:: **Table 6** **cpu_options** field description
+
+   +-----------------------+-----------------------+---------------------------------------------------------------------------------------------------------------------------------------+
+   | Parameter             | Type                  | Description                                                                                                                           |
+   +=======================+=======================+=======================================================================================================================================+
+   | hw:cpu_threads        | Integer               | **Definition**                                                                                                                        |
+   |                       |                       |                                                                                                                                       |
+   |                       |                       | Specifies whether to enable CPU hyper-threading.                                                                                      |
+   |                       |                       |                                                                                                                                       |
+   |                       |                       | This parameter can be set to **1** (disabling hyper-threading) only when all of the following conditions are met:                     |
+   |                       |                       |                                                                                                                                       |
+   |                       |                       | -  The ECS is being created or resized.                                                                                               |
+   |                       |                       |                                                                                                                                       |
+   |                       |                       | -  The **os_extra_specs** parameter of the target flavor contains:                                                                    |
+   |                       |                       |                                                                                                                                       |
+   |                       |                       |    -  **hw:cpu_policy**, whose value is set to **dedicated**                                                                          |
+   |                       |                       |    -  **hw:cpu_threads**, whose value is set to **2**                                                                                 |
+   |                       |                       |                                                                                                                                       |
+   |                       |                       |    To query **os_extra_specs** details, call the :ref:`Listing Flavor Details and Extended Information <en-us_topic_0020212656>` API. |
+   |                       |                       |                                                                                                                                       |
+   |                       |                       | **Range**                                                                                                                             |
+   |                       |                       |                                                                                                                                       |
+   |                       |                       | -  **1**: Disable hyper-threading.                                                                                                    |
+   |                       |                       | -  **2**: Enable hyper-threading.                                                                                                     |
+   +-----------------------+-----------------------+---------------------------------------------------------------------------------------------------------------------------------------+
+
 .. _en-us_topic_0094148850__table137954971413:
 
-.. table:: **Table 6** **security_options** field description
+.. table:: **Table 7** **security_options** field description
 
    +-----------------+-----------------+-----------------+------------------------------------------------------------+
    | Parameter       | Mandatory       | Type            | Description                                                |
