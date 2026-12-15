@@ -26,6 +26,7 @@ Recommended: :ref:`Computing-accelerated P2s <en-us_topic_0097289624__section145
 
 -  P series
 
+   -  :ref:`Computing-accelerated P6e <en-us_topic_0097289624__section121281859193016>`
    -  :ref:`Computing-accelerated P5e <en-us_topic_0097289624__section7795174175814>`
    -  :ref:`Computing-accelerated P5s <en-us_topic_0097289624__section453311473114>` (recommended)
    -  :ref:`Computing-accelerated P3 <en-us_topic_0097289624__section48861652193>`
@@ -84,14 +85,17 @@ Images Supported by GPU-accelerated ECSs
    |                       |                       | -  Windows Server 2022 Standard 64bit      |
    |                       |                       | -  Windows Server 2019 Standard 64bit      |
    +-----------------------+-----------------------+--------------------------------------------+
-   | Computing-accelerated | P5e                   | -  CentOS 7.9 64bit                        |
-   |                       |                       | -  CentOS 7.8 64bit                        |
-   |                       |                       | -  CentOS 7.7 64bit                        |
-   |                       |                       | -  CentOS 7.6 64bit                        |
+   | Computing-accelerated | P6e                   | -  Ubuntu 24.04 64bit                      |
    |                       |                       | -  Ubuntu 22.04 64bit                      |
-   |                       |                       | -  Ubuntu 20.04 64bit                      |
-   |                       |                       | -  Ubuntu 18.04 64bit                      |
-   |                       |                       | -  Ubuntu 16.04 64bit                      |
+   |                       |                       | -  Windows Server 2025 Standard 64bit      |
+   |                       |                       | -  Windows Server 2022 Standard 64bit      |
+   |                       |                       | -  Windows Server 2019 Standard 64bit      |
+   +-----------------------+-----------------------+--------------------------------------------+
+   | Computing-accelerated | P5e                   | -  Ubuntu 24.04 64bit                      |
+   |                       |                       | -  Ubuntu 22.04 64bit                      |
+   |                       |                       | -  Windows Server 2025 Standard 64bit      |
+   |                       |                       | -  Windows Server 2022 Standard 64bit      |
+   |                       |                       | -  Windows Server 2019 Standard 64bit      |
    +-----------------------+-----------------------+--------------------------------------------+
    | Computing-accelerated | P5s                   | -  Ubuntu 24.04 64bit                      |
    |                       |                       | -  Ubuntu 22.04 64bit                      |
@@ -226,7 +230,7 @@ G7v ECSs are used in graphics acceleration scenarios, such as graphics rendering
 -  AutoCAD
 -  3ds Max
 -  MAYA
--  Agisoft PhotoScan
+-  Agisoft Metashape
 -  ContextCapture
 -  Adobe Premiere Pro
 -  Solidworks
@@ -304,7 +308,7 @@ G7 ECSs are used in graphics acceleration scenarios, such as graphics rendering,
 -  AutoCAD
 -  3ds Max
 -  MAYA
--  Agisoft PhotoScan
+-  Agisoft Metashape
 -  ContextCapture
 -  Adobe Premiere Pro
 -  Solidworks
@@ -379,7 +383,7 @@ G6 ECSs are used in graphics acceleration scenarios, such as graphics rendering,
 -  AutoCAD
 -  3ds Max
 -  MAYA
--  Agisoft PhotoScan
+-  Agisoft Metashape
 -  ContextCapture
 
 **Notes**
@@ -398,6 +402,50 @@ G6 ECSs are used in graphics acceleration scenarios, such as graphics rendering,
 
 -  GPU-accelerated ECSs do not support live migration.
 
+.. _en-us_topic_0097289624__section121281859193016:
+
+Computing-accelerated P6e
+-------------------------
+
+**Overview**
+
+P6e ECSs use high-performance NVIDIA Tesla H200 NVL to deliver outstanding training.
+
+**Specifications**
+
+.. table:: **Table 5** P6e ECS specifications
+
+   +----------------+-------+--------------+-----------------------------------------+---------------------------+-----------------+-----------+----------------+---------------+------------------+----------------+----------------------------------+
+   | Flavor         | vCPUs | Memory (GiB) | Max./Assured Network Bandwidth (Gbit/s) | Max. Network PPS (10,000) | Max. NIC Queues | Max. NICs | Max. EVS Disks | GPUs          | GPU Memory (GiB) | Virtualization | Hardware                         |
+   +================+=======+==============+=========================================+===========================+=================+===========+================+===============+==================+================+==================================+
+   | p6e.20xlarge.9 | 80    | 716          | 32/18                                   | 750                       | 32              | 8         | 60             | 2 \* H200 Nvl | 282              | KVM            | CPU: Intel® Xeon® Platinum 8458P |
+   +----------------+-------+--------------+-----------------------------------------+---------------------------+-----------------+-----------+----------------+---------------+------------------+----------------+----------------------------------+
+   | p6e.40xlarge.9 | 160   | 1432         | 40/36                                   | 850                       | 32              | 8         | 60             | 4 \* H200 Nvl | 564              | KVM            |                                  |
+   +----------------+-------+--------------+-----------------------------------------+---------------------------+-----------------+-----------+----------------+---------------+------------------+----------------+----------------------------------+
+
+**P6e ECS Features**
+
+-  1:9 ratio of vCPUs to memory
+-  CPU: 4th Generation Intel® Xeon® Scalable 8458P processors (2.7 GHz of basic frequency and 3.8 GHz of turbo frequency)
+-  Each GPU provides 141 GiB of GPU memory and 3,341 TFLOPS INT8 compute.
+-  The GPU memory bandwidth can reach up to 4.8 TB/s.
+
+**Supported Software**
+
+P6e ECSs are used in computing acceleration scenarios, such as deep learning training, inference, scientific computing, molecular modeling, and seismic analysis. If the software is required to support GPU CUDA parallel computing, use P6e ECSs. P6e ECSs support the following commonly used software:
+
+-  Common deep learning frameworks, such as TensorFlow, Spark, PyTorch, MXNet, and Caffe
+-  CUDA GPU rendering supported by RedShift for Autodesk 3ds Max and V-Ray for 3ds Max
+-  Agisoft Metashape
+-  HeavyDB
+-  More than 2,000 GPU-accelerated applications such as Amber, NAMD, and VASP
+
+**Notes**
+
+-  P6e ECSs support automatic recovery when the hosts accommodating such ECSs become faulty.
+-  After a P6e ECS is stopped, its basic resources (vCPUs, memory, image, and encoding cards) are not billed, but its system disk is billed based on the disk capacity. If other service resources, such as EVS disks, EIPs, and bandwidth are associated with the ECS, these resources are billed separately.
+-  Specifications of P6e ECSs can only be changed to other specifications of the same instance type.
+
 .. _en-us_topic_0097289624__section7795174175814:
 
 Computing-accelerated P5e
@@ -409,7 +457,7 @@ P5e ECSs use high-performance NVIDIA Tesla H100 NVL to deliver outstanding train
 
 **Specifications**
 
-.. table:: **Table 5** P5e ECS specifications
+.. table:: **Table 6** P5e ECS specifications
 
    +-----------------+-------+--------------+-----------------------------------------+---------------------------+-----------------+-----------+----------------+--------------+------------------+----------------+----------------------------------+
    | Flavor          | vCPUs | Memory (GiB) | Max./Assured Network Bandwidth (Gbit/s) | Max. Network PPS (10,000) | Max. NIC Queues | Max. NICs | Max. EVS Disks | GPUs         | GPU Memory (GiB) | Virtualization | Hardware                         |
@@ -434,8 +482,8 @@ P5e ECSs are used in computing acceleration scenarios, such as deep learning tra
 
 -  Common deep learning frameworks, such as TensorFlow, Spark, PyTorch, MXNet, and Caffe
 -  CUDA GPU rendering supported by RedShift for Autodesk 3ds Max and V-Ray for 3ds Max
--  Agisoft PhotoScan
--  MapD
+-  Agisoft Metashape
+-  HeavyDB
 -  More than 2,000 GPU-accelerated applications such as Amber, NAMD, and VASP
 
 **Notes**
@@ -455,7 +503,7 @@ P5s ECSs use high-performance NVIDIA Tesla H100 PCIe to provide outstanding real
 
 **Specifications**
 
-.. table:: **Table 6** P5s ECS specifications
+.. table:: **Table 7** P5s ECS specifications
 
    +-----------------+-------+--------------+-----------------------------------------+---------------------------+-----------------+-----------+----------------+---------------+------------------+----------------+----------------------------------+
    | Flavor          | vCPUs | Memory (GiB) | Max./Assured Network Bandwidth (Gbit/s) | Max. Network PPS (10,000) | Max. NIC Queues | Max. NICs | Max. EVS Disks | GPUs          | GPU Memory (GiB) | Virtualization | Hardware                         |
@@ -482,8 +530,8 @@ P5s ECSs are used in computing acceleration scenarios, such as deep learning tra
 
 -  Common deep learning frameworks, such as TensorFlow, Spark, PyTorch, MXNet, and Caffe
 -  CUDA GPU rendering supported by RedShift for Autodesk 3ds Max and V-Ray for 3ds Max
--  Agisoft PhotoScan
--  MapD
+-  Agisoft Metashape
+-  HeavyDB
 -  More than 2,000 GPU-accelerated applications such as Amber, NAMD, and VASP
 
 **Notes**
@@ -504,7 +552,7 @@ P3 ECSs use NVIDIA A100 GPUs and provide flexibility and ultra-high-performance 
 
 **Specifications**
 
-.. table:: **Table 7** P3 ECS specifications
+.. table:: **Table 8** P3 ECS specifications
 
    +---------------+-------+--------+-----------------------------------------+------------------+-----------------+-----------+----------------+-----------------------+------------+----------------+------------------------------+
    | Flavor        | vCPUs | Memory | Max./Assured Network Bandwidth (Gbit/s) | Max. Network PPS | Max. NIC Queues | Max. NICs | Max. EVS Disks | GPUs                  | GPU Memory | Virtualization | Hardware                     |
@@ -556,8 +604,8 @@ P3 ECSs are used in computing acceleration scenarios, such as deep learning trai
 
 -  Common deep learning frameworks, such as TensorFlow, Spark, PyTorch, MXNet, and Caffe
 -  CUDA GPU rendering supported by RedShift for Autodesk 3ds Max and V-Ray for 3ds Max
--  Agisoft PhotoScan
--  MapD
+-  Agisoft Metashape
+-  HeavyDB
 -  More than 2,000 GPU-accelerated applications such as Amber, NAMD, and VASP
 
 **Notes**
@@ -583,7 +631,7 @@ P2s ECSs use NVIDIA Tesla V100 GPUs to provide flexibility, high-performance com
 
 **Specifications**
 
-.. table:: **Table 8** P2s ECS specifications
+.. table:: **Table 9** P2s ECS specifications
 
    +----------------+-------+--------+-----------------------------------------+---------------------------+-----------------+-----------+----------------+----------+----------------+------------------+----------------+-----------------------------+
    | Flavor         | vCPUs | Memory | Max./Assured Network Bandwidth (Gbit/s) | Max. Network PPS (10,000) | Max. NIC Queues | Max. NICs | Max. EVS Disks | GPUs     | GPU Connection | GPU Memory (GiB) | Virtualization | Hardware                    |
@@ -635,8 +683,8 @@ P2s ECSs are used in computing acceleration scenarios, such as deep learning tra
 
 -  Common deep learning frameworks, such as TensorFlow, Caffe, PyTorch, and MXNet
 -  CUDA GPU rendering supported by RedShift for Autodesk 3ds Max and V-Ray for 3ds Max
--  Agisoft PhotoScan
--  MapD
+-  Agisoft Metashape
+-  HeavyDB
 
 **Notes**
 
@@ -662,7 +710,7 @@ P2v ECSs use NVIDIA Tesla V100 GPUs and deliver high flexibility, high-performan
 
 **Specifications**
 
-.. table:: **Table 9** P2v ECS specifications
+.. table:: **Table 10** P2v ECS specifications
 
    +----------------+-------+--------+-----------------------------------------+---------------------------+-----------------+-----------+----------------+----------+----------------+------------+----------------+-------------------------------------------+
    | Flavor         | vCPUs | Memory | Max./Assured Network Bandwidth (Gbit/s) | Max. Network PPS (10,000) | Max. NIC Queues | Max. NICs | Max. EVS Disks | GPUs     | GPU Connection | GPU Memory | Virtualization | Hardware                                  |
@@ -714,8 +762,8 @@ P2v ECSs are used in computing acceleration scenarios, such as deep learning tra
 
 -  Common deep learning frameworks, such as TensorFlow, Caffe, PyTorch, and MXNet
 -  CUDA GPU rendering supported by RedShift for Autodesk 3ds Max and V-Ray for 3ds Max
--  Agisoft PhotoScan
--  MapD
+-  Agisoft Metashape
+-  HeavyDB
 
 **Notes**
 
@@ -742,7 +790,7 @@ Pi5e ECSs use NVIDIA Ada Lovelace L4 Tensor Core GPUs that are dedicated to real
 
 **Specifications**
 
-.. table:: **Table 10** Pi5e ECS specifications
+.. table:: **Table 11** Pi5e ECS specifications
 
    +-----------------+-------+--------+-----------------------------------------+------------------+-----------------+-----------+----------------+--------+------------+-------------+----------------+-----------------------------+
    | Flavor          | vCPUs | Memory | Max./Assured Network Bandwidth (Gbit/s) | Max. Network PPS | Max. NIC Queues | Max. NICs | Max. EVS Disks | GPUs   | GPU Memory | Local Disks | Virtualization | Hardware                    |
@@ -788,7 +836,7 @@ Pi2 ECSs use NVIDIA Tesla T4 GPUs dedicated to real-time AI inference. These ECS
 
 **Specifications**
 
-.. table:: **Table 11** Pi2 ECS specifications
+.. table:: **Table 12** Pi2 ECS specifications
 
    +----------------+-------+--------+--------------------------------+------------------+-----------------+-----------+----------------+--------+------------+-------------+----------------+----------------------------------------------------------------------------------+
    | Flavor         | vCPUs | Memory | Max./Assured Network Bandwidth | Max. Network PPS | Max. NIC Queues | Max. NICs | Max. EVS Disks | GPUs   | GPU Memory | Local Disks | Virtualization | Hardware                                                                         |

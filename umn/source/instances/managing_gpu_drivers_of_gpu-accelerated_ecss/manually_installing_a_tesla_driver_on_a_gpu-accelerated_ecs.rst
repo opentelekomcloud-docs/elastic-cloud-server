@@ -39,6 +39,7 @@ Constraints
       ========== ============ ============== =======
       ECS Series Product Type Product Series Product
       ========== ============ ============== =======
+      P6e        Tesla        H-Series       H200
       P5e        Tesla        H-Series       H100
       P5s        Tesla        H-Series       H100
       P3         Tesla        A-Series       A100
