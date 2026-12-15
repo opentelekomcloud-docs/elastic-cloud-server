@@ -97,6 +97,8 @@ Downloading GRID Driver and Software License Packages
       +------------+--------------------+-----------------------------+------------------+
       | P2v        | GPU passthrough    | Select a version as needed. | x86_64           |
       +------------+--------------------+-----------------------------+------------------+
+      | P6e        | GPU passthrough    | Select a version as needed. | x86_64           |
+      +------------+--------------------+-----------------------------+------------------+
       | P5e        | GPU passthrough    | Select a version as needed. | x86_64           |
       +------------+--------------------+-----------------------------+------------------+
       | P5s        | GPU passthrough    | Select a version as needed. | x86_64           |
